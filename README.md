@@ -1,5 +1,5 @@
 # FORMA — AI Architectural Inspiration System
-
+![FORMA Project Cover](FORMA_Thumbnail.png)
 **Software Engineering | Interactive Prototype**
 
 Effat University — Computer Science | Fall 2026
