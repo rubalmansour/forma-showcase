@@ -24,17 +24,18 @@ Uploading FORMA_GitHub_under_10MB.mp4…
 
 
 ## Application Screenshots
+
 ### Landing Page
-![Landing Page](screenshots/entry.png)
+![Landing Page](screenshots%20/entry.png)
 
 ### Concept Studio
-![Concept Studio](screenshots/concept-studio.png)
+![Concept Studio](screenshots%20/concept-studio.png)
 
 ### Project Interface
-![Project Interface](screenshots/project.png)
+![Project Interface](screenshots%20/project.png)
 
 ### Design Comparison
-![Design Comparison](screenshots/comparison.png)
+![Design Comparison](screenshots%20/comparison.png)
 ## Technologies
 
 - HTML
