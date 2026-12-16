@@ -20,8 +20,7 @@ and design exploration.
 
 ## Video Demo
 
-Uploading FORMA_GitHub_under_10MB.mp4…
-
+https://github.com/user-attachments/assets/eab43d0f-f41f-4c4f-906e-46655d62e8aa
 
 ## Application Screenshots
 
